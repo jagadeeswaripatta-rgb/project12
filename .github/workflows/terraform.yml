@@ -7,7 +7,7 @@ on:
 jobs:
   terraform-plan:
     runs-on: ubuntu-latest
-    Environment: Dev
+    environment: Dev
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
